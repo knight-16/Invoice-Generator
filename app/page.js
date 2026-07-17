@@ -1,8 +1,9 @@
+import Login from "@/pages/login";
 
 export default function Home() {
   return (
-    <div>
-      home
-    </div>
+    <main>
+      <Login />
+    </main>
   );
 }
